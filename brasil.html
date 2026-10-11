@@ -1,19 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site Noticias</title>
+    <meta name="description" content="As principais notícias do Brasil no Notícias Cidade.">
+    <title>Brasil | Notícias Cidade</title>
 
     <link rel="stylesheet" href="css/estilos.css">
 
 </head>
 
-<body>
+<body class="brasil">
     <!--Inicio Container-->
     <div id="container">
         <header id="topo">
-           <h1 class="logo">Noticias Cidade</h1>
+           <h1 class="logo">Notícias Cidade</h1>
            <nav>
                 <ul id="navegacao">
                         <li class="primeiro">
@@ -31,69 +32,65 @@
                         <li>
                             <a id="fotos" href="fotos.html">Fotos</a></li>
                 </ul>
-            </nav>    
+            </nav>
         </header><!--Fim Topo-->
-    
-    <main id="pag-brasil">
+
+    <main class="conteudo-2col">
         <section id="primario">
 
             <article class="caixa destaque">
                 <h2>Última entrevista</h2>
                 <div class="caixa-conteudo">
-                    <h3>entrevista com Felipe Silva</h3>
-                     <img class="imagem-principal" src="imagens/doutor.jpg"  width="100%">
-                   <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                   </p>
-                   <a href="">Leia mais!</a>
+                    <h3>Entrevista com Felipe Silva</h3>
+                    <img class="imagem-principal" src="imagens/doutor.jpg" alt="Médico de uniforme azul e touca, de braços cruzados, em uma sala de cirurgia">
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    </p>
+                    <a href="#">Leia mais!</a>
                 </div>
             </article>
 
             <article class="caixa">
-                <h2>Mundo</h2>
+                <h2>Brasil</h2>
                 <div class="caixa-conteudo">
-                    <ul id="lista-noticias">
+                    <ul class="lista-noticias">
                         <li>
-                            <a href="">
-                                <img src="imagens/tecnologia.jpg" width="80px">
-                                <h3>Crise européia!</h3>
+                            <a href="#">
+                                <img src="imagens/cidade.jpg" alt="Prédios de uma cidade vistos da água, com blocos de gelo flutuando">
+                                <h3>Câmara aprova projeto!</h3>
                                 <p>
-                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
                                 </p>
-
                             </a>
                         </li>
 
                         <li>
-                            <a href="">
-                            <img src="imagens/tecnologia.jpg" width="80px">
-                                <h3>usa tentam novo acordo!</h3>
+                            <a href="#">
+                                <img src="imagens/cidade.jpg" alt="Prédios de uma cidade vistos da água, com blocos de gelo flutuando">
+                                <h3>Obras de infraestrutura anunciadas!</h3>
                                 <p>
-                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
                                 </p>
-
                             </a>
                         </li>
 
                         <li>
-                            <a href="">
-                                <img src="imagens/tecnologia.jpg" width="80px">
-                                <h3>guerra na síria!</h3>
+                            <a href="#">
+                                <img src="imagens/cidade.jpg" alt="Prédios de uma cidade vistos da água, com blocos de gelo flutuando">
+                                <h3>Novo calendário divulgado!</h3>
                                 <p>
-                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
                                 </p>
-
                             </a>
                         </li>
 
                         <li>
-                            <a href="">
-                                <img src="imagens/tecnologia.jpg" width="80px">
-                                <h3>rússia aprova lei!</h3>
+                            <a href="#">
+                                <img src="imagens/cidade.jpg" alt="Prédios de uma cidade vistos da água, com blocos de gelo flutuando">
+                                <h3>Prefeituras fecham acordo!</h3>
                                 <p>
-                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
                                 </p>
-
                             </a>
                         </li>
                     </ul>
@@ -103,59 +100,54 @@
 
         </section>
 
-          <aside id="lateral">
+        <aside id="lateral">
 
             <section class="caixa">
                 <h2>Entrevistas</h2>
                 <div class="caixa-conteudo">
                     <ul>
-                        <li><a href="">José Almeida</a></li>
-                        <li><a href="">Felipe Silva</a></li>
-                        <li><a href="">Renato Rodrigues</a></li>
-                        <li><a href="">Abelardo Silveira</a></li>
-                        <li><a href="">André Carlos</a></li>
-                        <li><a href="">Márcio Mello</a></li>
-                        <li><a href="">João Pedro</a></li>
-                        <li><a href="">Fernando Weiss</a></li>
+                        <li><a href="#">José Almeida</a></li>
+                        <li><a href="#">Felipe Silva</a></li>
+                        <li><a href="#">Renato Rodrigues</a></li>
+                        <li><a href="#">Abelardo Silveira</a></li>
+                        <li><a href="#">André Carlos</a></li>
+                        <li><a href="#">Márcio Mello</a></li>
+                        <li><a href="#">João Pedro</a></li>
+                        <li><a href="#">Fernando Weiss</a></li>
                     </ul>
                 </div>
             </section>
 
-                <section class="caixa">
-                <h2>News</h2>
+            <section class="caixa">
+                <h2>Newsletter</h2>
                 <div class="caixa-conteudo">
-                    
-                    <form >
+
+                    <form action="#" method="post">
                         <div>
-                            <label for="email">Email</label>
-                            <input type="text" name="email" 
-                            id="email" placeholder="Digite seu e-mail">
+                            <label for="email">E-mail</label>
+                            <input type="email" name="email"
+                            id="email" placeholder="Digite seu e-mail" autocomplete="email" required>
                         </div>
 
                         <div>
                            <input class="submit" type="submit" value="Cadastrar">
                         </div>
-                        
+
                     </form>
                 </div>
             </section>
-            
-            
+
         </aside><!--fim lateral-->
 
     </main>
-
 
 </div><!--Fim Container-->
 
 <footer id="container-rodape">
     <div id="rodape">
-         &copy; Copyright 2000-2018 Notícias Cidade
+         &copy; 2026 Notícias Cidade
     </div>
 </footer>
 
 </body>
-
-
-
 </html>
