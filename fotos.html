@@ -6,6 +6,7 @@
     <meta name="description" content="Galeria de fotos do Notícias Cidade.">
     <title>Fotos | Notícias Cidade</title>
 
+    <link rel="icon" href="imagens/logo.png">
     <link rel="stylesheet" href="css/estilos.css">
 
 </head>
@@ -14,8 +15,9 @@
     <!--Inicio Container-->
     <div id="container">
         <header id="topo">
-           <h1 class="logo">Notícias Cidade</h1>
-           <nav>
+           <h1 class="logo">Notícias <span>Cidade</span></h1>
+           <p class="data-atual" id="data-atual"></p>
+           <nav aria-label="Navegação principal">
                 <ul id="navegacao">
                         <li class="primeiro">
                             <a id="home" href="index.html">Home</a></li>
@@ -45,27 +47,27 @@
                     <div class="galeria">
 
                         <figure>
-                            <img src="imagens/cidade.jpg" alt="Prédios de uma cidade vistos da água, com blocos de gelo flutuando">
+                            <img loading="lazy" decoding="async" src="imagens/cidade.jpg" alt="Prédios de uma cidade vistos da água, com blocos de gelo flutuando">
                             <figcaption>A cidade vista da água</figcaption>
                         </figure>
 
                         <figure>
-                            <img src="imagens/taxi.jpg" alt="Táxis amarelos em uma rua cercada por prédios altos">
+                            <img loading="lazy" decoding="async" src="imagens/taxi.jpg" alt="Táxis amarelos em uma rua cercada por prédios altos">
                             <figcaption>Táxis no centro</figcaption>
                         </figure>
 
                         <figure>
-                            <img src="imagens/mundo.jpg" alt="Prédios de vidro modernos às margens de um rio">
+                            <img loading="lazy" decoding="async" src="imagens/mundo.jpg" alt="Prédios de vidro modernos às margens de um rio">
                             <figcaption>Prédios às margens do rio</figcaption>
                         </figure>
 
                         <figure>
-                            <img src="imagens/doutor.jpg" alt="Médico de uniforme azul e touca, de braços cruzados, em uma sala de cirurgia">
+                            <img loading="lazy" decoding="async" src="imagens/doutor.jpg" alt="Médico de uniforme azul e touca, de braços cruzados, em uma sala de cirurgia">
                             <figcaption>Entrevista com Felipe Silva</figcaption>
                         </figure>
 
                         <figure>
-                            <img src="imagens/tecnologia.jpg" alt="Mesa de trabalho com notebook, caderno, caneta e uma xícara de café">
+                            <img loading="lazy" decoding="async" src="imagens/tecnologia.jpg" alt="Mesa de trabalho com notebook, caderno, caneta e uma xícara de café">
                             <figcaption>Novas tecnologias</figcaption>
                         </figure>
 
@@ -80,9 +82,10 @@
 
 <footer id="container-rodape">
     <div id="rodape">
-         &copy; 2026 Notícias Cidade
+         &copy; <span id="ano-atual">2026</span> Notícias Cidade
     </div>
 </footer>
 
+    <script src="js/main.js"></script>
 </body>
 </html>

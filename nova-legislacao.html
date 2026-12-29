@@ -6,6 +6,7 @@
     <meta name="description" content="Entenda a nova legislação em destaque no Notícias Cidade.">
     <title>Nova Legislação | Notícias Cidade</title>
 
+    <link rel="icon" href="imagens/logo.png">
     <link rel="stylesheet" href="css/estilos.css">
 
 </head>
@@ -14,8 +15,9 @@
     <!--Inicio Container-->
     <div id="container">
         <header id="topo">
-           <h1 class="logo">Notícias Cidade</h1>
-           <nav>
+           <h1 class="logo">Notícias <span>Cidade</span></h1>
+           <p class="data-atual" id="data-atual"></p>
+           <nav aria-label="Navegação principal">
                 <ul id="navegacao">
                         <li class="primeiro">
                             <a id="home" href="index.html">Home</a></li>
@@ -43,23 +45,26 @@
                 <h2>Destaque</h2>
                 <div class="caixa-conteudo">
                     <h3>Nova legislação</h3>
-                    <img class="imagem-principal" src="imagens/mundo.jpg" alt="Prédios de vidro modernos às margens de um rio">
+                    <img fetchpriority="high" class="imagem-principal" src="imagens/mundo.jpg" alt="Prédios de vidro modernos às margens de um rio">
                     <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        A nova legislação reúne regras que afetam diretamente a rotina da cidade e promete mudar a forma como serviços e atividades são organizados.
+                    </p>
+                    <p>
+                        Para moradores e empresas, o ponto principal é entender os prazos de adaptação, as responsabilidades de cada setor e quais documentos passam a ser exigidos.
+                    </p>
+                    <p>
+                        Especialistas ouvidos pela reportagem destacam que a fiscalização e a comunicação clara serão decisivas para a medida sair do papel sem gerar confusão.</p>
+
+                    <p>
+                        Resumo da reportagem com os principais pontos, o contexto da decisão e o que muda para a população.
+                        Entenda o que foi anunciado, quem será afetado e quais são os próximos passos.
+                        Acompanhe os detalhes, os números envolvidos e as reações de especialistas e moradores.
                     </p>
 
                     <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    </p>
-
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Veja como a medida pode impactar o dia a dia e o que ainda falta ser definido.
+                        Os principais fatos, depoimentos e desdobramentos reunidos em uma leitura rápida.
+                        Resumo da reportagem com os principais pontos, o contexto da decisão e o que muda para a população.
                     </p>
 
                     <p>
@@ -75,9 +80,10 @@
 
 <footer id="container-rodape">
     <div id="rodape">
-         &copy; 2026 Notícias Cidade
+         &copy; <span id="ano-atual">2026</span> Notícias Cidade
     </div>
 </footer>
 
+    <script src="js/main.js"></script>
 </body>
 </html>
